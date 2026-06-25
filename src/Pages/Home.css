@@ -1,0 +1,264 @@
+/* --- BASE DESKTOP STYLES --- */
+.home-page-container {
+  background-color: rgb(34, 34, 34);
+  width: 100%;
+}
+
+.Home {
+    width: 100%;
+    min-height: 100vh; /* Changed from height to min-height to enable expansion */
+    background-color: rgb(34, 34, 34);
+    color: white;
+    padding: 140px 10% 60px 10%; /* Balanced desktop padding adjustments */
+    display: flex;
+    gap: 8%;
+    box-sizing: border-box;
+}
+
+.home-left {
+    width: 50%;
+}
+
+.Home span {
+  color: #ff6600;
+}
+
+.Home h2 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.Home h1 {
+    font-size: 50px; /* Made title slightly more prominent */
+    margin: 10px 0;
+    line-height: 1.2;
+}
+
+.typing-wrapper {
+  font-size: 28px;
+  font-weight: 500;
+  min-height: 40px; 
+  margin-top: 5px;
+}
+
+.dynamic-text {
+  color: #ff6600; 
+}
+
+.Home p {
+    font-size: 1.1rem;
+    margin-top: 25px;
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.fill-btn {
+  background-color: #ff6600;
+  color: #ffffff;
+  border: 2px solid #ff6600;
+}
+
+.fill-btn:hover {
+  background-color: transparent;
+  color: #ff6600;
+}
+
+.outline-btn {
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ff6600;
+}
+
+.outline-btn:hover {
+  background-color: #ff6600;
+  color: #ffffff;
+}
+
+.social-row {
+  display: flex;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.social-circles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 2px solid #ff6600;
+  border-radius: 50%;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-circles:hover {
+  background-color: #ff6600;
+  color: #0c0c0c;
+  transform: translateY(-3px);
+}
+
+.social-circles i {
+    font-size: 20px;
+}
+
+.home-right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle {
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    border: 4px solid #ff6600;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 25px rgba(255, 102, 0, 0.2);
+    animation: floatImage 4s ease-in-out infinite;
+}
+
+.portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@keyframes floatImage {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Bottom Metrics Layout Panel */
+.home-card {
+    width: 100%;
+    background-color: #0c0c0c;
+    padding: 40px 10%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    box-sizing: border-box;
+}
+
+.homecard {
+    background-color: #111111;
+    border: 1px solid #ff6600;
+    border-radius: 20px;
+    padding: 25px 15px;
+    text-align: center;
+    color: white;
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.homecard:hover {
+  transform: translateY(-5px);
+}
+
+.homecard span {
+    color: #ff6600;
+    font-size: 40px;
+}
+
+
+/* --- SMALL SCREENS RESPONSIVE BREAKPOINT (992px and down) --- */
+@media screen and (max-width: 992px) {
+  .Home {
+    flex-direction: column; /* Puts image section gracefully at top on mobiles */
+    gap: 40px;
+    padding: 120px 6% 40px 6%;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .home-left, .home-right {
+    width: 100%;
+  }
+
+  .home-right {
+    margin-bottom: 20px;
+  }
+
+  .circle {
+    width: 280px;
+    height: 280px; /* Scales picture circle down properly on smaller screens */
+  }
+
+  .Home h1 {
+    font-size: 38px;
+  }
+
+  .typing-wrapper {
+    font-size: 22px;
+    justify-content: center;
+  }
+
+  .Home p {
+    font-size: 1rem;
+    margin-top: 20px;
+  }
+
+  .home-buttons {
+    justify-content: center;
+    flex-wrap: wrap; /* Wraps the buttons onto new lines if screens get tiny */
+    gap: 15px;
+  }
+
+  .cta-btn {
+    width: 100%; /* Fully block-stretches buttons on phone viewports */
+    max-width: 280px;
+    padding: 12px 20px;
+  }
+
+  .social-row {
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  /* Metric cards adapt dynamically */
+  .home-card {
+    grid-template-columns: repeat(2, 1fr); /* Splits seamlessly into a clean 2x2 layout matrix grid */
+    padding: 40px 6%;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .Home h1 {
+    font-size: 32px;
+  }
+
+  .circle {
+    width: 240px;
+    height: 240px;
+  }
+
+  .home-card {
+    grid-template-columns: 1fr; /* Vertical layout execution path for extra compact small screen viewports */
+    gap: 15px;
+  }
+}

@@ -1,0 +1,190 @@
+.contact {
+  width: 100%;
+  min-height: 100vh;
+  font-size: 20px;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;   
+  background-color: rgb(24, 24, 24);
+  padding: 40px 0; 
+  box-sizing: border-box;
+
+}
+
+
+.contact-main {
+  width: 100%;
+  min-height: 65vh; 
+  padding: 0 10%;
+  margin-top: 20px;
+  display: flex;
+  gap: 40px;
+  box-sizing: border-box;
+}
+
+.contact-left,
+.contact-right {
+  width: 100%;
+  border: 1px solid #5e5c5b;
+  background-color: #1a1919;
+  border-radius: 20px;
+  padding: 35px 30px;
+  box-sizing: border-box;
+}
+
+.contact-left h2 {
+  color: #ff6600;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.details {
+  color: white;
+  padding: 16px 20px;
+  margin: 20px 0;
+  background-color: #343434;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  
+  position: relative;
+  overflow: hidden;
+  transition: background-color 0.25s ease;
+  box-sizing: border-box;
+  word-break: break-word; 
+}
+
+.details i {
+  font-size: 1.3rem;
+  flex-shrink: 0;
+  color: #ff6600;
+  margin-right: 10px;
+}
+
+.details a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.2s ease;
+}
+
+.details a:hover {
+  color: #ff6600;
+}
+
+.details::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background-color: #ff6600;
+  transform: scaleY(0);
+  transition: transform 0.2s ease-in-out;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.details:hover::before {
+  transform: scaleY(1); 
+}
+
+.details:hover {
+  background-color: #1e1e1e;
+}
+
+
+@media screen and (max-width: 992px) {
+  .contact {
+    padding: 40px 0;
+  }
+
+  .contact h1 {
+    font-size: 2rem;
+  }
+
+  .contact-main {
+    flex-direction: column; 
+    padding: 0 5%;          
+    gap: 25px;             
+    height: auto;           
+  }
+
+  .contact-left,
+  .contact-right {
+    padding: 25px 20px;     
+  }
+
+  .contact-left h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .details {
+    font-size: 0.95rem;     
+    margin: 14px 0;         
+    padding: 14px 16px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contact-main {
+    padding: 0 4%;         
+  }
+  
+  .details {
+    font-size: 0.88rem;     
+    gap: 8px;
+  }
+}
+
+
+
+.contact-form h4 {
+  margin-bottom: 15px;
+  margin-top: 20px;
+  font-weight: 500;
+  color:white;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  font-size: 18px;
+  outline: none;
+  transition: 0.3s;
+}
+
+
+.contact-form textarea {
+  resize: none;
+  min-height: 150px;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: #ff6600;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #f8b88d;
+  color: #ff6600;
+}
+
+.result-message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 600;
+  color: green;
+} 

@@ -1,0 +1,88 @@
+.skills{
+    width: 100%;
+    min-height: 60vh;
+    background-color: black;
+    color: white;
+    padding: 40px 10%;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.skilld-title{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    color: #ff6600;
+    margin-bottom: 40px;
+}
+
+.skills-grid-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+
+.skill-card {
+    background-color: #1a1a1a;
+    border-radius: 16px;
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+    border: 1px solid #222222;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    background-color: #222222;
+}
+
+/* Skill Icon Element */
+.skill-icon-wrapper {
+    color: #ff6600; /* Pure orange icon highlights */
+    font-size: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Skill Card Typography Label */
+.skill-card-name {
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 0.3px;
+}
+
+/* --- RESPONSIVE MEDIA ADAPTATION BROKEN CHANNELS --- */
+@media (max-width: 1024px) {
+    .skills-grid-container {
+        grid-template-columns: repeat(3, 1fr); /* 3 Columns on Tablet screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .skills-grid-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 Columns on Smaller Panels */
+        gap: 18px;
+    }
+    .skilld-title {
+        font-size: 30px;
+        margin-bottom: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-grid-container {
+        grid-template-columns: 1fr; /* Stack neatly into single column format on micro-mobile layouts */
+    }
+    .skills {
+        padding: 40px 6%;
+    }
+}
